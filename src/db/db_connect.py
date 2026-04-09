@@ -20,7 +20,7 @@ def get_db_engine():
 
     # SQLAlchemy 연결 문자열 (MySQL + pymysql 드라이버 사용)
     # 형식: mysql+pymysql://유저명:비밀번호@호스트:포트/DB이름
-    database_url = f"mysql+pymysql://{db_user}:{db_password}@{db_host}:{db_port}/{db_name}"
+    database_url = f"mysql+pymysql://{db_user}@{db_host}:{db_port}/{db_name}"
 
     try:
         # 엔진 생성 (연결 통로 개설)
